@@ -1,0 +1,24 @@
+@font-face {
+   font-family: "Gotham Medium";
+   src: url("fonts/Gotham-Medium.woff2") format("woff2");
+   font-weight: normal;
+   font-style: normal;
+}
+@font-face {
+   font-family: "Gotham Thin";
+   src: url("fonts/Gotham-Thin.woff2") format("woff2");
+   font-weight: normal;
+   font-style: normal;
+}
+@font-face {
+   font-family: "Gotham Light";
+   src: url("fonts/Gotham-Light.woff2") format("woff2");
+   font-weight: normal;
+   font-style: normal;
+}
+@font-face {
+   font-family: "Gotham";
+   src: url("fonts/Gotham-Book.woff2") format("woff2");
+   font-weight: normal;
+   font-style: normal;
+}
